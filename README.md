@@ -13,7 +13,7 @@
 
 ### 🛠️ Tech Stack & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql,sklearn,pytorch,tensorflow,git,github,vscode,azure" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,sklearn,pytorch,tensorflow,git,github,vscode" />
 </p>
 
 ---
